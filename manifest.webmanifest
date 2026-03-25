@@ -1,0 +1,25 @@
+{
+  "name": "BAS GRC Playbook",
+  "short_name": "BAS GRC",
+  "description": "A pocket-ready GRC playbook researched by Bhramaastra Advisory Services.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#071B4A",
+  "theme_color": "#1149A8",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

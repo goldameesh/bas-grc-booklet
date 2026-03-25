@@ -5,6 +5,14 @@
 <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1.0,user-scalable=no,viewport-fit=cover">
 <meta name="theme-color" content="#1149A8">
 <title>The Leader's Playbook: GRC — Bhramaastra Advisory Services</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="BAS GRC">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="description" content="The Leader's Playbook: GRC — a pocket-ready BAS guide for Governance, Risk, and Compliance.">
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Raleway:wght@300;400;500;600;700&display=swap');
 
@@ -647,6 +655,13 @@ document.addEventListener('touchend',e=>{
 
 // ── BOOT — synchronous, no RAF, no transitions needed ─────────────────────────
 show(0);
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('./service-worker.js').catch(err => {
+      console.error('Service worker registration failed:', err);
+    });
+  });
+}
 </script>
 </body>
 </html>
